@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #111827;
+    margin: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  code,
+  pre,
+  kbd {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Clean minimal scrollbars */
+.zyron-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.zyron-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.zyron-scroll::-webkit-scrollbar-thumb {
+  background: rgba(15, 41, 66, 0.16);
+  border-radius: 3px;
+}
+
+.zyron-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 41, 66, 0.28);
+}
+
+/* Syntax highlighting tokens (clean clinical light palette) */
+.hljs {
+  color: #1e293b;
+  background: transparent;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: #64748b;
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: #0f2942;
+  font-weight: 600;
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag .hljs-attr {
+  color: #0f766e;
+}
+
+.hljs-string,
+.hljs-doctag {
+  color: #047857;
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-selector-id {
+  color: #1e40af;
+  font-weight: 600;
+}

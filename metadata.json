@@ -1,0 +1,6 @@
+{
+  "name": "ZYRON",
+  "description": "Intelligence Without Limits. ZYRON AI Healthcare Assistant for everyday health guidance and immediate emergency first-aid support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
